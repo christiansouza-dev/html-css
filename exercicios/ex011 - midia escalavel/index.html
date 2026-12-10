@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mídias em HTML5</title>
+</head>
+<body>
+    <h1>Imagem Dinâmica</h1>
+    <p>Tente abrir este site em vários dispositivos diferentes ou simplesmente aumente ou diminua o tamanho do seu navegador </p>
+    <picture>
+        <source media="(max-width: 750px)" srcset="imagens/foto-p.png" type="image/png">
+        <source media="(max-width: 1050px)" srcset="imagens/foto-m.png" type="image/png">
+        <img src="imagens/foto-g.png" alt="Imagem flexível">
+    </picture>
+        <h2>Teste 2</h2>
+    <picture>
+        <source media="(max-width: 750px)" srcset="imagens/Abobora200.png" type="image/png">
+        <img src="imagens/Abobora-de-bigode.png" alt="imagem flexível">
+    </picture>
+<br>
+<h1>Reproduzindo Áudio</h1>
+<p>Vamos aprender a reproduzir áudios em HTML5</p>
+<audio src="midia/Rage Yeat 02.mp3" controls autoplay></audio>
+<br>
+<audio preload="metadata" autoplay controls> 
+    <source src="midia/Remix 67.mp3" type="audio/mpeg">
+    <source src="midia/Remix 67.ogg" type="audio/ogg">
+    <source src="midia/Remix 67.wav" type="audio/wav">
+    <p>Infelizmente não foi possível reproduzir o áudio. <a href="midia/Remix 67.mp3">Clique aqui</a> para baixar o arquivo.</p>
+</audio>
+</body>
+</html>

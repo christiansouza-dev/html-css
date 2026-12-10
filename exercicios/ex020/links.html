@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Links</title>
+    <style>
+        /* # é id
+        . é class
+        : é pseudo classe
+        :: é pseudo elemento 
+        > é children */
+        a {
+            color: red;
+            text-decoration: none;
+            font-weight: bolder;
+        }
+
+        a:visited {
+            color: darkred;
+        }
+
+        a:hover {
+            color: black;
+            text-decoration: underline;
+        }
+
+        a:active {
+            color: darkorange;
+        }
+        .especial {
+            background-color: cadetblue;
+        }
+        .especial::before {
+            content:'→ (link)';
+        }
+        .especial::after {
+            content:'(link) ←';
+            text-decoration: none;
+            font-weight: normal;
+            color: darkgreen;
+        }
+
+    </style>
+</head>
+
+<body>
+    <h1>Personalizando links</h1>
+    <ul>
+        <li> <a href="https://www.youtube.com/watch?v=_nmyzC-z2vk" target="_blank" rel="next">Youtube 01  gemaplys</a> </li>
+        <li> <a href="https://youtu.be/hyQkK2_kppw" class="especial" target="_blank" rel="next">Youtube 02  </a> </li>
+    </ul> 
+</body>
+</html>
